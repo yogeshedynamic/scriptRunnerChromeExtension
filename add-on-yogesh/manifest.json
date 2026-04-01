@@ -1,0 +1,21 @@
+{
+	"name": "Extension Add On Yogesh",
+	"version": "1.0",
+	"web_accessible_resources": ["*.jpg","*.JPG","*.png","*.*"],
+	"manifest_version": 2,
+	"permissions": [
+		"activeTab",
+		"<all_urls>"
+	],
+	"content_scripts":[
+		{
+		"matches":["<all_urls>"],
+		"js": ["js/jquery-3.6.0.min.js", "js/contentScript.js"]
+		}
+	],
+		"browser_action":{
+			"default_title":"Extension Add On Yogesh",
+			"default_popup":"contentHtml.html",
+			"default_icon":"img/logo.png"
+		} 
+}
